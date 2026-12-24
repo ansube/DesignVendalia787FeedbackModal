@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Lets Vendalia787 users share product feedback through an accessible, mobile-friendly form with clear categories, ratings, and submission confirmation.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
